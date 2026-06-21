@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>협의회 참석 현황</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>협의회 참석 현황</h1>
+
+<form id="attendanceForm">
+
+<input type="text" id="name" placeholder="이름" required>
+
+<select id="department">
+<option>교육지원과</option>
+<option>행정지원과</option>
+<option>학교종합지원센터</option>
+</select>
+
+<select id="attendance">
+<option>참석</option>
+<option>불참</option>
+</select>
+
+<select id="drink">
+<option>아메리카노</option>
+<option>카페라떼</option>
+<option>아이스티</option>
+<option>생수</option>
+</select>
+
+<select id="fee">
+<option>납부</option>
+<option>미납</option>
+</select>
+
+<button type="submit">등록</button>
+
+</form>
+
+<table>
+<thead>
+<tr>
+<th>이름</th>
+<th>소속과</th>
+<th>참석</th>
+<th>음료</th>
+<th>참가비</th>
+</tr>
+</thead>
+
+<tbody id="tableBody"></tbody>
+
+</table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
